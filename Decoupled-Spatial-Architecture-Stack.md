@@ -3,7 +3,7 @@
 ### Prerequisites
 
 ```
-$ sudo apt-get install autoconf build-essential
+$ sudo apt-get install autoconf build-essential texinfo
 ```
 
 Build the decoupled-spatial architecture stack from the source.
