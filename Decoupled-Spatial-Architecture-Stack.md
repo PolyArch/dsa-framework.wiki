@@ -3,7 +3,10 @@
 ### Prerequisites
 
 ```
-$ sudo apt-get install autoconf build-essential texinfo flex bison
+$ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev \
+  libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc \
+  qt4-dev-tools libqt4-dev python-dev scons \
+  libgoogle-perftools-dev
 ```
 
 Build the decoupled-spatial architecture stack from the source.
