@@ -11,13 +11,15 @@ $ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-d
 ```
 
 #### Misc
-CMake 3.12 is required.
-Python hex package is required.
+CMake 3.12 is required. You can go to CMake official page to get the latest one.
 
+Python hex package is required. It seems to be a default package from Anaconda.
+
+#### Build the Stack
 
 Build the decoupled-spatial architecture stack from the source.
 ```
 $ git clone --recursive [this repo]
 $ source setup.sh
-$ make build-all
+$ make
 ```
