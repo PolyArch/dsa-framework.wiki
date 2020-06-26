@@ -2,10 +2,10 @@
 
 ### Packages
 ```
-$ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev      \
-                       libgmp-dev gawk build-essential bison flex texinfo gperf libtool \
-                       patchutils bc qt4-dev-tools libqt4-dev python-dev scons          \
-                       libgoogle-perftools-dev python-six libssl-dev flex bison libz-dev
+$ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev        \
+                       libgmp-dev gawk build-essential bison flex texinfo gperf libtool   \
+                       patchutils bc qt4-dev-tools libqt4-dev python-dev scons flex bison \
+                       libgoogle-perftools-dev python-six libssl-dev zlib1g-dev
 ```
 
 ### Misc
