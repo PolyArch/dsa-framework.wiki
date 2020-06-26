@@ -1,6 +1,6 @@
-### Prerequisites
+## Prerequisites
 
-#### Packages
+### Packages
 ```
 $ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev \
                        libgmp-dev gawk build-essential bison flex texinfo gperf libtool \
@@ -8,12 +8,12 @@ $ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-d
                        libgoogle-perftools-dev python-six
 ```
 
-#### Misc
+### Misc
 CMake 3.12 is required. You can go to CMake official page to get the latest one.
 
 Python hex package is required. It seems to be a default package from Anaconda.
 
-#### Build the Stack
+## Build the Stack
 
 Build the decoupled-spatial architecture stack from the source.
 ```
