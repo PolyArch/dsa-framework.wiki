@@ -22,3 +22,19 @@ $ source setup.sh
 $ source $HOME/anaconda/bin/activate
 $ make
 ```
+
+## Run an Example
+
+Run a manually programmed example:
+
+```
+cd ss-workloads/dsp-benchmarks/gemm
+make sb-new.log
+```
+
+Run a compiled example:
+
+```
+cd ss-workloads/Compilation/MachSuite/
+./run.sh opt-ss-gemm.out
+```
