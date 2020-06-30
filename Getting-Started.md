@@ -28,13 +28,13 @@ $ make
 Run a manually programmed example:
 
 ```
-cd ss-workloads/dsp-benchmarks/gemm
+cd dsa-apps/manual/dsp-benchmarks/gemm
 make sb-new.log
 ```
 
 Run a compiled example:
 
 ```
-cd ss-workloads/Compilation/MachSuite/
+cd dsa-apps/compiled/MachSuite/
 ./run.sh opt-ss-gemm.out
 ```
