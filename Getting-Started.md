@@ -8,8 +8,11 @@ $ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-d
                        libgoogle-perftools-dev python-six libssl-dev zlib1g-dev
 ```
 
+It requires `scons` to build gem5`. scons-4.x` is not compatible, and LTO>=6.0 is not compatible. It is recommended to use [Anaconda](https://www.anaconda.com/products/individual) to manage the Python environment.
+
+
 ### Misc
-CMake 3.12 is required. You can go to [CMake official page](https://cmake.org/download/) to get the latest one.
+CMake at least 3.12 is required. You can go to [CMake official page](https://cmake.org/download/) to get the latest one.
 
 Python hex package is required for riscv-opcode. It seems to be a default package from [Anaconda](https://www.anaconda.com/products/individual).
 
