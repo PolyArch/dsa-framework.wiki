@@ -8,7 +8,7 @@ $ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-d
                        libgoogle-perftools-dev python-six libssl-dev zlib1g-dev
 ```
 
-It requires `scons` to build gem5`. scons-4.x` is not compatible, and LTO>=6.0 is not compatible. It is recommended to use [Anaconda](https://www.anaconda.com/products/individual) to manage the Python environment.
+It requires `scons` to build gem5. `scons-4.x` and Python-3.8.3 dev lib are not compatible. It is recommended to use [Anaconda](https://www.anaconda.com/products/individual) to manage the Python environment.
 
 
 ### Misc
